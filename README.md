@@ -2,7 +2,7 @@
 
 An end-to-end data project: clone the open [PhonePe Pulse](https://github.com/PhonePe/pulse) data, clean it with Python and Pandas, store it in SQLite, and explore it in an interactive Streamlit dashboard with a live India map built with Plotly.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Live demo:**https://phone-pe-pulse-bxoogiidkciba6kkpzmqpv.streamlit.app/
 **Demo video:** _add your LinkedIn post link here_
 
 ![Dashboard overview](docs/screenshots/overview.png)

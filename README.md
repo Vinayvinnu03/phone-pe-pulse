@@ -73,8 +73,8 @@ State names are mapped to the GeoJSON names in `dashboard_data.py` (for example 
 Requires Python 3.10 or newer and Git.
 
 ```bash
-git clone https://github.com/<your-username>/phonepe-pulse.git
-cd phonepe-pulse
+git clone https://github.com/Vinayvinnu03/phone-pe-pulse.git
+cd phone-pe-pulse
 
 python -m venv venv
 # Windows
